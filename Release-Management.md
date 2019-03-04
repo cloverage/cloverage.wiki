@@ -4,7 +4,7 @@ lshift, who formerly stewarded Cloverage development, uses an in-house password.
 
 ```
 CLOJARS_USERNAME=... CLOJARS_PASSWORD=... lein release
-``
+```
 
 This command should be run in both the `cloverage` and `lein-cloverage` folders.
 
